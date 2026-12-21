@@ -2,8 +2,10 @@ name: ci
 
 on:
   push:
-    branches: [master, main]
-  pull_request:
+    branches: [whisperkey-147-windows-check]
+
+permissions:
+  contents: read
 
 jobs:
   test:
